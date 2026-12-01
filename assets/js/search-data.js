@@ -16,6 +16,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/blog/";
           },
+        },{id: "nav-awards",
+          title: "awards",
+          description: "my academic achievements",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/awards/";
+          },
         },{id: "nav-courses",
           title: "courses",
           description: "relevant coursework",
@@ -30,13 +37,6 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "nav-awards",
-          title: "awards",
-          description: "my academic achievements",
-          section: "Navigation",
-          handler: () => {
-            window.location.href = "/awards/";
-          },
         },{id: "nav-bookshelf",
           title: "bookshelf",
           description: "",
@@ -48,7 +48,7 @@ ninja.data = [{
         
           title: "LCBEE Business Ethics Conference 2026",
         
-        description: "my key takeaways from the business ethics conference",
+        description: "my key takeaways from the ai and ethics conference",
         section: "Posts",
         handler: () => {
           
