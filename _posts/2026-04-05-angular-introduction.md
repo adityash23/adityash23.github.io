@@ -5,7 +5,7 @@ date: 2026-04-05 14:24:00
 description: an introduction to some basic functionalities in angular
 tags: software-eng front-end 
 categories: academic
-featured: true
+featured: false
 ---
 
 Angular is a front-end web framework maintained by Google. This post covers some of the basic functionalities in Angular such as data binding, directives, services, pipes and routing to create multi page applications.
