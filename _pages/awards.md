@@ -9,7 +9,7 @@ nav_order: 2
 
 This page summarizes scholarships, academic awards, and other recognitions I have received during my undergraduate studies.
 
-### Academic Merit Awards
+### **Academic Merit Awards**
 
 #### Emily Ross Crawford Scholarship
 Awarded by the Faculty of Science to candidates of high academic merit in the work of the U1 or U2 year.
@@ -32,7 +32,9 @@ Awarded by the Scholarships and Student Aid Office on the basis of academic meri
 #### Mr. Chan Chee Keung and Mrs. Chan Au Yuk Bing Memorial Scholarship
 Awarded by the Faculty of Science Scholarships Committee on the basis of academic merit for one or more outstanding students who have completed at least one year in a BSc program in the Faculty of Science.
 
-### Tutoring Contribution Awards 
+---
+
+### **Tutoring Contribution Awards**
 {: #tutoring-awards}
 
 #### Richard Tomlinson Undergraduate Award

@@ -27,9 +27,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I'm an undergraduate Honors Computer Science student at McGill University and a former Summer Technology Analyst at [Morgan Stanley](https://www.morganstanley.com). I represented McGill University at the [2026 ICPC North America Northeast Regional Contest](https://ne.na.icpc.global). 
+I'm an undergraduate Honors Computer Science student at McGill University and a former Summer Technology Analyst at [Morgan Stanley](https://www.morganstanley.com). 
 
-I have previously worked on graphical applications in social networks and energy consumption of Machine Learning models. Check out [my research experience as a SURA recipient](https://www.instagram.com/reel/DSKy59jjlXF/). 
+I represented McGill University at the [2026 ICPC North America Northeast Regional Contest](https://ne.na.icpc.global). I have previously worked on graphical applications in social networks and energy consumption of Machine Learning models. Check out [my research experience as a SURA recipient](https://www.instagram.com/reel/DSKy59jjlXF/). 
 
 I love teaching and have tutored for multiple Computer Science courses during my undergraduate degree. I have also [received multiple awards](/awards/#tutoring-awards) for my tutoring contributions. Here's [a video featuring me as a Sci-Learn Peer Mentor](https://www.instagram.com/reel/Dej9fluxcqW/).
 
